@@ -1,0 +1,8 @@
+C:\Users\UCLAB825\Downloads\Proyecto-Sem3\Proyecto-Sem3\bin\Debug\Proyecto-Sem3.exe.config
+C:\Users\UCLAB825\Downloads\Proyecto-Sem3\Proyecto-Sem3\bin\Debug\Proyecto-Sem3.exe
+C:\Users\UCLAB825\Downloads\Proyecto-Sem3\Proyecto-Sem3\bin\Debug\Proyecto-Sem3.pdb
+C:\Users\UCLAB825\Downloads\Proyecto-Sem3\Proyecto-Sem3\obj\Debug\Proyecto-Sem3.csproj.AssemblyReference.cache
+C:\Users\UCLAB825\Downloads\Proyecto-Sem3\Proyecto-Sem3\obj\Debug\Proyecto-Sem3.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB825\Downloads\Proyecto-Sem3\Proyecto-Sem3\obj\Debug\Proyecto-Sem3.exe
+C:\Users\UCLAB825\Downloads\Proyecto-Sem3\Proyecto-Sem3\obj\Debug\Proyecto-Sem3.pdb
+C:\Users\UCLAB825\Downloads\Proyecto-Sem3\Proyecto-Sem3\obj\Debug\Proyecto-Sem3.exe.config
